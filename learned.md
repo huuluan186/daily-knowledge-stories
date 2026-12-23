@@ -1,4 +1,4 @@
-# Nhật ký Kiến thức Hàng ngày (Daily Curiosity Log)
+# Nhật ký Curio — Những kiến thức thú vị mỗi ngày
 
 > Danh sách các câu chuyện đã đọc để tránh trùng lặp giữa các ngày.
 
