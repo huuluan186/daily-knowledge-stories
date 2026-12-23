@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Curio — Những kiến thức thú vị mỗi ngày</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Lora:ital,wght@0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <button class="brand" id="brandHome" type="button" title="Về bài mới nhất">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+            <path d="M12 21V11M12 11C12 7.5 9.5 5 6 5C6 8.5 8.5 11 12 11ZM12 11C12 7 15 4 19 4C19 8 16 11 12 11ZM12 15C14.5 15 17 13.5 18 11.5" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="12" cy="4" r="1.5" fill="currentColor"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>Curio</strong>
+          <small>Những kiến thức thú vị mỗi ngày</small>
+        </span>
+      </button>
+
+      <nav class="nav-tabs" role="tablist" aria-label="Điều hướng chính">
+        <button class="nav-tab active" data-view="reader" role="tab" aria-selected="true" type="button">
+          <span class="tab-icon" aria-hidden="true">✦</span>
+          <span>Bài mới nhất</span>
+        </button>
+        <button class="nav-tab" data-view="history" role="tab" aria-selected="false" type="button">
+          <span class="tab-icon" aria-hidden="true">◷</span>
+          <span>Lịch sử</span>
+          <span class="nav-badge" id="historyCount">0</span>
+        </button>
+        <button class="nav-tab" data-view="synthesis" role="tab" aria-selected="false" type="button">
+          <span class="tab-icon" aria-hidden="true">◈</span>
+          <span>Tổng hợp</span>
+        </button>
+        <button class="nav-tab" data-view="tree" role="tab" aria-selected="false" type="button">
+          <span class="tab-icon" aria-hidden="true">❖</span>
+          <span>Sơ đồ cây</span>
+        </button>
+      </nav>
+
+      <div class="topbar-actions">
+        <div class="live-pill" id="liveStatus" title="Trang sẽ tự cập nhật ngay khi có bài học mới">
+          <span class="live-dot"></span>
+          <span class="live-label">Đang kết nối</span>
+        </div>
+        <button class="icon-btn" id="themeToggle" type="button" title="Chuyển chế độ Sáng hoặc Tối" aria-label="Chuyển chế độ Sáng hoặc Tối">
+          <span id="themeIcon">☾</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="app-main">
+    <!-- MÀN HÌNH 1: ĐỌC BÀI MỚI NHẤT -->
+    <section class="view active" id="view-reader" aria-label="Đọc bài học">
+      <div class="reader-shell" id="readerContent"></div>
+    </section>
+
+    <!-- MÀN HÌNH 2: LỊCH SỬ CÂU CHUYỆN -->
+    <section class="view" id="view-history" aria-label="Lịch sử câu chuyện">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Lưu trữ những điều đã đọc</p>
+          <h1>Lịch sử câu chuyện</h1>
+        </div>
+        <div class="history-tools">
+          <label class="search-box">
+            <span class="search-ico" aria-hidden="true">⌕</span>
+            <input type="search" id="searchInput" placeholder="Tìm tiêu đề, sự kiện, từ khóa... (nhấn /)" autocomplete="off" />
+          </label>
+          <button class="chip-btn" id="favFilterBtn" type="button">★ Yêu thích</button>
+          <button class="chip-btn" id="sortToggleBtn" type="button">↓ Mới nhất</button>
+        </div>
+      </div>
+      <div class="filter-bar" id="domainFilters"></div>
+      <div class="active-tag-bar" id="activeTagBar" hidden></div>
+      <div class="timeline" id="historyList"></div>
+    </section>
+
+    <!-- MÀN HÌNH 3: TỔNG HỢP -->
+    <section class="view" id="view-synthesis" aria-label="Tổng hợp kho tri thức">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Nhìn lại toàn bộ hành trình</p>
+          <h1>Tổng hợp Kho Tri Thức</h1>
+        </div>
+      </div>
+      <div id="synthesisContent"></div>
+    </section>
+
+    <!-- MÀN HÌNH 4: SƠ ĐỒ CÂY CÂU CHUYỆN -->
+    <section class="view view-tree" id="view-tree" aria-label="Sơ đồ cây câu chuyện">
+      <div class="tree-toolbar">
+        <div class="tree-title-group">
+          <h1>Sơ đồ Cây Câu Chuyện</h1>
+          <span class="tree-subtitle">Gốc tri thức → Lĩnh vực → Câu chuyện → Nhánh mở rộng</span>
+        </div>
+        <div class="tree-controls">
+          <div class="segmented" role="group" aria-label="Cách hiển thị sơ đồ">
+            <button class="seg-btn active" data-tree-mode="domain" type="button">Theo lĩnh vực</button>
+            <button class="seg-btn" data-tree-mode="lineage" type="button">Theo trình tự thời gian</button>
+          </div>
+          <label class="toggle-check">
+            <input type="checkbox" id="toggleBuds" checked />
+            <span>Gợi ý mở rộng</span>
+          </label>
+          <label class="toggle-check">
+            <input type="checkbox" id="toggleLinks" checked />
+            <span>Liên kết liên quan</span>
+          </label>
+          <div class="zoom-group">
+            <button class="zoom-btn" id="zoomOut" type="button" title="Thu nhỏ">−</button>
+            <span class="zoom-val" id="zoomLabel">100%</span>
+            <button class="zoom-btn" id="zoomIn" type="button" title="Phóng to">+</button>
+            <button class="zoom-btn zoom-fit" id="zoomFit" type="button" title="Căn vừa khung hình">Vừa khung</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="tree-stage">
+        <div class="tree-canvas-wrap" id="treeCanvasWrap">
+          <svg id="treeSvg" class="tree-svg" xmlns="http://www.w3.org/2000/svg"></svg>
+          <div class="tree-legend">
+            <span><i class="leg-dot leg-story"></i> Bài đã đọc</span>
+            <span><i class="leg-dot leg-bud"></i> Gợi ý đào sâu</span>
+            <span><i class="leg-line"></i> Liên kết liên quan</span>
+            <span class="leg-hint">Kéo để di chuyển · Cuộn chuột để thu phóng · Bấm vào từng mục để xem nhanh</span>
+          </div>
+        </div>
+
+        <aside class="tree-inspector" id="treeInspector" hidden>
+          <button class="inspector-close" id="inspectorClose" type="button" aria-label="Đóng bảng xem nhanh">✕</button>
+          <div id="inspectorBody"></div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <div class="toast-stack" id="toastStack" aria-live="polite"></div>
+
+  <script src="/app.js"></script>
+</body>
+</html>

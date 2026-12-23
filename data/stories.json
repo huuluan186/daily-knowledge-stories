@@ -1,0 +1,155 @@
+{
+  "version": 1,
+  "stories": [
+    {
+      "id": "day-1",
+      "dayNumber": 1,
+      "date": "2026-12-21",
+      "title": "Vì sao giới khoa học phải trục vớt tàu chiến trăm năm tuổi để làm thiết bị y tế?",
+      "shortTitle": "Thép sạch phóng xạ từ xác tàu chiến cổ",
+      "summary": "Thép sản xuất sau năm 1945 đều nhiễm lượng nhỏ bụi phóng xạ từ các vụ thử hạt nhân, nên nhiều thiết bị đo siêu nhạy từng phải lấy thép từ xác tàu đắm trước thời điểm đó.",
+      "domain": "Chuyện hậu trường thế giới hiện đại",
+      "subdomains": [
+        "Vật lý",
+        "Lịch sử"
+      ],
+      "tags": [
+        "1945",
+        "Hạt nhân",
+        "Vật liệu",
+        "Scapa Flow",
+        "Vật lý hạt"
+      ],
+      "era": "1919 – Nay",
+      "hook": "Hầu như mọi khối thép được luyện sau năm 1945 đều mang theo một lượng nhỏ đồng vị phóng xạ từ bầu khí quyển. Điều này vô hại trong đời sống hằng ngày, nhưng từng khiến các nhà khoa học phải lặn xuống biển tìm thép từ những con tàu chiến đã chìm hơn một thế kỷ để chế tạo máy đo y tế.",
+      "body": [
+        "Trong công nghiệp luyện thép hiện đại, các nhà máy thổi một lượng lớn không khí hoặc oxy trực tiếp vào lò gang nóng chảy để khử tạp chất. Trước năm 1945, không khí Trái Đất chưa từng có bụi phóng xạ nhân tạo. Nhưng từ sau vụ thử hạt nhân Trinity ngày 16/7/1945 cùng hàng trăm vụ thử bom nguyên tử ngoài khí quyển trong các thập kỷ tiếp theo, nhiều đồng vị phóng xạ như Cobalt-60 đã phát tán khắp khí quyển và đi thẳng vào các mẻ thép mới.",
+        "Lượng phóng xạ này rất nhỏ, hoàn toàn không ảnh hưởng tới sức khỏe con người khi dùng trong xe cộ, nhà cửa hay đồ gia dụng. Tuy nhiên, nó lại gây nhiễu nặng cho các thiết bị đo bức xạ siêu nhạy như máy đo phóng xạ toàn thân trong bệnh viện, ống đếm Geiger hay buồng thí nghiệm vật lý hạt. Nếu bản thân lớp vỏ che chắn bằng thép cũng phát ra bức xạ, cảm biến đặt bên trong sẽ không thể phân biệt được tín hiệu thật.",
+        "Để giải quyết vấn đề này, giới khoa học phải tìm loại thép sản xuất trước năm 1945, gọi là thép nền phóng xạ thấp (low-background steel). Nguồn cung nổi tiếng nhất nằm dưới đáy vịnh Scapa Flow ở Scotland. Ngày 21/6/1919, hạm đội Đức gồm 74 tàu chiến bị giữ sau Thế chiến I đã đồng loạt tự đánh đắm để không rơi vào tay quân Đồng minh. Suốt nhiều thập kỷ sau đó, xác những con tàu này được trục vớt dần để cung cấp thép sạch cho thiết bị y học và thí nghiệm hạt nhân."
+      ],
+      "twist": [
+        "Với những thí nghiệm săn tìm hạt neutrino và vật chất tối cần độ tinh khiết còn cao hơn nữa, các nhà vật lý từng phối hợp với giới khảo cổ để tận dụng những thỏi chì La Mã 2.000 năm tuổi vớt từ tàu buôn cổ ở Địa Trung Hải. Sau hai nghìn năm, đồng vị phóng xạ tự nhiên Chì-210 trong đó đã phân rã gần như hoàn toàn.",
+        "Từ sau Hiệp ước Cấm thử hạt nhân trong khí quyển năm 1963, lượng phóng xạ nền trong không khí đã giảm dần đáng kể, nhờ vậy thép mới luyện hiện nay đang dần đạt đủ độ sạch cho nhiều loại thiết bị đo."
+      ],
+      "rabbitHoles": [
+        {
+          "id": "rh-1-1",
+          "title": "Vụ 74 tàu chiến Đức tự đánh đắm ở Scapa Flow năm 1919",
+          "prompt": "Tìm hiểu sâu hơn nhánh mở rộng từ Ngày #1: Kể lại vụ 74 tàu chiến Đức đồng loạt tự đánh đắm ở vịnh Scapa Flow năm 1919 chỉ sau một mật lệnh bằng cờ hiệu."
+        },
+        {
+          "id": "rh-1-2",
+          "title": "Cuộc tranh luận giữa khảo cổ học và vật lý quanh các thỏi chì La Mã cổ",
+          "prompt": "Tìm hiểu sâu hơn nhánh mở rộng từ Ngày #1: Kể về cuộc tranh luận giữa các nhà khảo cổ và nhà vật lý khi phải nấu chảy những thỏi chì La Mã 2.000 năm tuổi để phục vụ thí nghiệm vật lý hạt."
+        }
+      ],
+      "parentId": null,
+      "parentRabbitHoleId": null,
+      "relatedIds": [
+        "day-2"
+      ],
+      "favorite": false,
+      "note": ""
+    },
+    {
+      "id": "day-2",
+      "dayNumber": 2,
+      "date": "2026-12-22",
+      "title": "Bức phù điêu gỗ nghe lén Đại sứ Mỹ suốt 7 năm mà không cần pin",
+      "shortTitle": "Thiết bị nghe lén không pin trong Đại ấn Hoa Kỳ",
+      "summary": "Món quà gỗ thiếu nhi Liên Xô tặng Đại sứ Mỹ năm 1945 giấu bên trong một thiết bị nghe lén không dùng pin, hoạt động suốt 7 năm và là tiền thân của công nghệ RFID.",
+      "domain": "Tình báo & Chiến tranh tâm lý",
+      "subdomains": [
+        "Lịch sử tình báo",
+        "Vật lý sóng vô tuyến"
+      ],
+      "tags": [
+        "1945",
+        "Chiến tranh Lạnh",
+        "RFID",
+        "Sóng vô tuyến",
+        "Léon Theremin"
+      ],
+      "era": "1945 – 1960",
+      "hook": "Tháng 8 năm 1945, Đại sứ Mỹ tại Moscow nhận được một bức phù điêu gỗ khắc hình Đại ấn Hoa Kỳ từ một nhóm thiếu nhi Liên Xô. Ông treo món quà đó ngay trong phòng làm việc suốt 7 năm mà không biết bên trong có một thiết bị nghe lén tinh vi bậc nhất thời Chiến tranh Lạnh.",
+      "body": [
+        "Ngày 4/8/1945, tổ chức Thiếu niên Tiền phong Liên Xô trao tặng Đại sứ Mỹ W. Averell Harriman bức phù điêu Đại ấn Hoa Kỳ như một cử chỉ hữu nghị giữa các nước đồng minh sau Thế chiến II. Món quà này được treo tại tư dinh Spaso House qua bốn nhiệm kỳ đại sứ liên tiếp, từ năm 1945 đến năm 1952.",
+        "Bên trong lớp gỗ là một thiết bị nghe lén mang mật danh \"The Thing\" (thường gọi là thiết bị Đại ấn), do nhà phát minh Léon Theremin thiết kế. Trước đó, ông vốn nổi tiếng là người sáng chế ra cây đàn điện tử Theremin chơi bằng cử chỉ tay trong không trung.",
+        "Điều khiến thiết bị này qua mặt được mọi đợt kiểm tra an ninh của Mỹ là nó không hề có pin, dây dẫn hay mạch điện tử chủ động. Cấu tạo bên trong chỉ gồm một hộp cộng hưởng rỗng với màng kim loại rất mỏng và một thanh ăng-ten nhỏ. Khi phía Liên Xô chiếu một chùm sóng vô tuyến từ tòa nhà gần đó vào bức phù điêu, giọng nói trong phòng làm màng kim loại rung nhẹ, kéo theo tín hiệu sóng phản xạ thay đổi tương ứng và truyền âm thanh ngược về máy thu. Vì nó im lặng hoàn toàn lúc không bị chiếu sóng, máy dò thông thường không thể phát hiện ra.",
+        "Đến năm 1951, một kỹ thuật viên vô tuyến người Anh tình cờ bắt được giọng tùy viên Mỹ trên tần số của Liên Xô. Một năm sau, đội an ninh Mỹ quét sóng đúng lúc thiết bị đang bị kích hoạt nên lần ra vị trí, rồi bổ đôi bức phù điêu gỗ mới thấy lõi đồng ẩn bên trong."
+      ],
+      "twist": [
+        "Nguyên lý cộng hưởng thụ động không cần nguồn điện của thiết bị này được xem là tiền thân trực tiếp của công nghệ RFID, đang được dùng rộng rãi trong thẻ từ ra vào, thẻ giữ xe và chip thanh toán không tiếp xúc hiện nay.",
+        "Năm 1960, sau vụ máy bay trinh sát U-2 của Mỹ bị bắn rơi, Liên Xô đưa vấn đề gián điệp ra chỉ trích Mỹ tại Hội đồng Bảo an Liên Hợp Quốc. Ngay tại phiên họp đó, Đại sứ Mỹ Henry Cabot Lodge Jr. đã mang chính chiếc Đại ấn bị bổ đôi ra trưng bày trước hội trường để đáp trả."
+      ],
+      "rabbitHoles": [
+        {
+          "id": "rh-2-1",
+          "title": "Cuộc đời nhiều biến cố của nhà phát minh Léon Theremin",
+          "prompt": "Tìm hiểu sâu hơn nhánh mở rộng từ Ngày #2: Kể về cuộc đời của Léon Theremin, từ lúc nổi tiếng ở New York với cây đàn Theremin cho đến khi bị đưa về làm việc trong phòng thí nghiệm mật (sharashka) của Liên Xô."
+        },
+        {
+          "id": "rh-2-2",
+          "title": "Cách thẻ RFID ngày nay hoạt động không cần pin",
+          "prompt": "Tìm hiểu sâu hơn nhánh mở rộng từ Ngày #2: Giải thích cách thẻ RFID ngày nay sử dụng nguyên lý phản xạ sóng vô tuyến không cần pin tương tự thiết bị nghe lén trong Đại ấn Hoa Kỳ."
+        }
+      ],
+      "parentId": null,
+      "parentRabbitHoleId": null,
+      "relatedIds": [
+        "day-1"
+      ],
+      "favorite": false,
+      "note": ""
+    },
+    {
+      "id": "day-3",
+      "dayNumber": 3,
+      "date": "2026-12-22",
+      "title": "Hồ Peigneur năm 1980: Một mũi khoan dầu làm cạn sạch cả lòng hồ trong vài giờ",
+      "shortTitle": "Sự cố sụt cạn hồ Peigneur (1980)",
+      "summary": "Một sai số tọa độ khiến mũi khoan dầu đâm trúng trần mỏ muối ngầm, hút cạn toàn bộ hồ nước ngọt rộng 5 km² và làm nước biển chảy ngược vào đất liền.",
+      "domain": "Sai sót kỹ thuật & Hiệu ứng dây chuyền",
+      "subdomains": [
+        "Địa chất",
+        "Kỹ thuật"
+      ],
+      "tags": [
+        "1980",
+        "Louisiana",
+        "Mỏ muối",
+        "Sai số tọa độ",
+        "Địa chất"
+      ],
+      "era": "1980",
+      "hook": "Sáng ngày 20/11/1980 tại bang Louisiana (Mỹ), một lỗi tính toán tọa độ của giàn khoan dầu đã khiến cả hồ nước ngọt rộng hơn 5 km² biến thành xoáy nước khổng lồ, kéo giàn khoan, 11 chiếc sà lan và một phần vườn bách thảo xuống lòng đất chỉ trong vài giờ.",
+      "body": [
+        "Hồ Peigneur ban đầu là một hồ nước ngọt khá nông, độ sâu trung bình chỉ khoảng 3 mét. Điều đặc biệt là ngay bên dưới lớp đáy hồ tồn tại một hệ thống hầm mỏ muối đá rộng lớn của công ty Diamond Crystal Salt.",
+        "Do nhầm lẫn khi đối chiếu bản đồ tọa độ, giàn khoan dầu của hãng Texaco đã đưa mũi khoan đường kính 35 cm xuyên thẳng xuống trần hầm mỏ muối ở độ sâu hơn 370 mét.",
+        "Muối đá gặp nước ngọt lập tức hòa tan rất nhanh, làm lỗ thủng mở rộng không thể kiểm soát. Một xoáy nước rộng hơn 50 mét xuất hiện giữa hồ, hút toàn bộ lượng nước xuống các đường hầm bên dưới.",
+        "Mực nước hồ tụt nhanh đến mức con kênh nối hồ với vịnh Mexico bị đảo ngược dòng chảy. Nước biển đổ ngược từ kênh vào lòng hồ suốt hai ngày, tạo thành thác nước cao gần 50 mét, cũng là thác nước cao nhất từng ghi nhận ở bang Louisiana. Cùng lúc đó, lượng khí bị nén trong mỏ muối phụt ngược lên mặt hồ thành các cột nước cao tới hơn 100 mét."
+      ],
+      "twist": [
+        "Dù sự cố có quy mô địa chất rất lớn, toàn bộ 55 công nhân đang làm việc dưới hầm mỏ muối cùng nhân viên trên giàn khoan đều sơ tán kịp thời và không có ai thiệt mạng.",
+        "Chỉ sau một ngày, hồ Peigneur vĩnh viễn thay đổi hệ sinh thái: từ một hồ nước ngọt nông 3 mét, nó trở thành hồ nước lợ sâu nhất bang Louisiana với độ sâu khoảng 60 mét. Vài ngày sau khi áp suất dưới lòng đất ổn định, 9 trong số 11 chiếc sà lan bị cuốn xuống trước đó đã tự nổi trở lại mặt nước."
+      ],
+      "rabbitHoles": [
+        {
+          "id": "rh-3-1",
+          "title": "Cách Mỹ dùng mỏ muối ngầm làm kho dự trữ dầu chiến lược",
+          "prompt": "Tìm hiểu sâu hơn nhánh mở rộng từ Ngày #3: Giải thích vì sao và bằng cách nào Mỹ tận dụng các mỏ muối ngầm để làm kho dự trữ dầu mỏ chiến lược quy mô lớn."
+        },
+        {
+          "id": "rh-3-2",
+          "title": "Lỗi nhầm đơn vị đo khiến tàu thăm dò Mars Climate Orbiter rơi trên sao Hỏa",
+          "prompt": "Tìm hiểu sâu hơn nhánh mở rộng từ Ngày #3: Kể lại vụ lỗi đổi đơn vị đo giữa hệ Anh và hệ mét đã khiến tàu thăm dò Mars Climate Orbiter của NASA mất tích trên sao Hỏa năm 1999."
+        }
+      ],
+      "parentId": null,
+      "parentRabbitHoleId": null,
+      "relatedIds": [],
+      "favorite": false,
+      "note": ""
+    }
+  ]
+}
